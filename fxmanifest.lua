@@ -4,7 +4,7 @@ game 'gta5'
 name 'whip_media_previews'
 author 'Whippy'
 description 'whip\'s vehicle, NPC and tattoo pictures, and the emote menu\'s preview videos.'
-version '1.0.1'
+version '1.0.2'
 whip_updates 'WHIPFX/whip_media_previews'   -- whip_core checks this repository's releases for a newer version
 lua54 'yes'
 
